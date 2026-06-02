@@ -89,11 +89,11 @@ print(me.motto())
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/mohammedashrif076">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohammedashrif076&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+  <a href="https://github.com/AKMAshrif">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AKMAshrif&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
   </a>
-  <a href="https://github.com/mohammedashrif076">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedashrif076&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+  <a href="https://github.com/AKMAshrif">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AKMAshrif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
   </a>
 </div>
 
@@ -102,7 +102,7 @@ print(me.motto())
 ## 🔥 Streak Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=mohammedashrif076&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=AKMAshrif&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
 </div>
 
 ---
@@ -110,15 +110,22 @@ print(me.motto())
 ## 📈 Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedashrif076&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AKMAshrif&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
 </div>
 
 ---
 
-## 🏆 Trophy Wall
+## 🏅 Certifications & Badges
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohammedashrif076&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="GitHub Trophies"/>
+
+![Cisco Data Analytics](https://img.shields.io/badge/🏅_Data_Analytics_Essentials-Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco Cybersecurity](https://img.shields.io/badge/🔐_Intro_to_Cybersecurity-Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![UOM Python](https://img.shields.io/badge/🐍_Python_for_Beginners-University_of_Moratuwa_CODL-8B0000?style=for-the-badge&logo=python&logoColor=white)
+![UOM Web](https://img.shields.io/badge/🌐_Web_Design_for_Beginners-University_of_Moratuwa_CODL-8B0000?style=for-the-badge&logo=html5&logoColor=white)
+![IEEE Volunteer](https://img.shields.io/badge/🤝_IEEE_CS_Volunteer-SLTC_CloudSpace_v1.0-00629B?style=for-the-badge&logo=ieee&logoColor=white)
+![Leo Club](https://img.shields.io/badge/🦁_Leo_Club_Volunteer-Educatlyst_Project-FFD700?style=for-the-badge&logoColor=black)
+
 </div>
 
 ---
@@ -147,9 +154,9 @@ print(me.motto())
 
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
-| [**🔗 MentorHub — Career Connect**](https://github.com/mohammedashrif076) | React.js · Node.js · MySQL · Socket.io | Full-stack mentorship platform • role-based dashboards • real-time messaging • internship listings • REST API integration (SLTC Group Project, 2026) |
-| [**🌡️ Climate Change Data Analysis**](https://github.com/mohammedashrif076) | Python · Pandas · Matplotlib | EDA on global temperature dataset (1961–2023) • formal IEEE-format research report • insightful visualisations (Academic, 2024) |
-| [**🏥 Hospital Management System**](https://github.com/mohammedashrif076) | SQL · MySQL · ER Design | Normalised DB schema design • ER diagrams • full CRUD operations • primary/foreign key constraints (Academic, 2025) |
+| [**🔗 MentorHub — Career Connect**](https://github.com/AKMAshrif) | React.js · Node.js · MySQL · Socket.io | Full-stack mentorship platform • role-based dashboards • real-time messaging • internship listings • REST API integration (SLTC Group Project, 2026) |
+| [**🌡️ Climate Change Data Analysis**](https://github.com/AKMAshrif) | Python · Pandas · Matplotlib | EDA on global temperature dataset (1961–2023) • formal IEEE-format research report • insightful visualisations (Academic, 2024) |
+| [**🏥 Hospital Management System**](https://github.com/AKMAshrif) | SQL · MySQL · ER Design | Normalised DB schema design • ER diagrams • full CRUD operations • primary/foreign key constraints (Academic, 2025) |
 
 </div>
 
@@ -159,14 +166,14 @@ print(me.motto())
 
 <div align="center">
 
-| 🏆 | Achievement | Details |
-|:--:|:------------|:--------|
-| 📜 | **Data Analytics Essentials** | Cisco Networking Academy — 2026 |
-| 🔐 | **Introduction to Cybersecurity** | Cisco Networking Academy — Feb 2026 |
-| 🌐 | **Web Design for Beginners** | University of Moratuwa, CODL |
-| 🐍 | **Python for Beginners** | University of Moratuwa, CODL |
-| 🤝 | **Community Volunteer** | CloudSpace v1.0 · Leo Club Educatlyst · IEEE CS SLTC |
-| 🌍 | **Trilingual Communicator** | English (Professional) · Tamil (Native) · Sinhala |
+| 🏆 | Achievement | Issuer | Date | Cert ID |
+|:--:|:------------|:-------|:----:|:--------|
+| 📊 | **Data Analytics Essentials** | Cisco Networking Academy | 24 Apr 2026 | `453b536b-6a98-43c0-b80a-b317cd76b0f9` |
+| 🔐 | **Introduction to Cybersecurity** | Cisco Networking Academy | 15 Feb 2026 | `33b89517-8605-47d4-ae4c-12a783aa71ec` |
+| 🌐 | **Web Design for Beginners** | University of Moratuwa, CODL | — | `nO84qeK4r2` · [verify](https://open.uom.lk/verify) |
+| 🐍 | **Python for Beginners** | University of Moratuwa, CODL | 21 Sep 2024 | `RErWFyFCoK` · [verify](https://open.uom.lk/verify) |
+| 🤝 | **Community Volunteer** | CloudSpace v1.0 · Leo Club Educatlyst · IEEE CS SLTC | — | — |
+| 🌍 | **Trilingual Communicator** | English (Professional) · Tamil (Native) · Sinhala | — | — |
 
 </div>
 
@@ -202,11 +209,11 @@ print(me.motto())
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammedashrif076)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/mohammedashrif076)
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=flat-square&logo=github&logoColor=white)](https://github.com/mohammedashrif076)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohammedashrif076@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=mohammedashrif076&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/mohammedashrif076)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/AKMAshrif)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/AKMAshrif)
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=flat-square&logo=github&logoColor=white)](https://github.com/AKMAshrif)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:AKMAshrif@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=AKMAshrif&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/AKMAshrif)
 
 </div>
 
